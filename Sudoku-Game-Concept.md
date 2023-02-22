@@ -10,7 +10,7 @@
 3. [GAME FEATURES](#game-features)
     1. [UNIQUE SELLING POINTS](#unique-selling-points)
 4. [GAME OBJECTIVES](#game-objectives)
-    1. [SUB-OBJECTIVES](#sub-objectives)
+
 5. [Game Synopsis (Premise)](#game-synopsis-premise)
     1. [GAME SETTING](#game-setting)
     2. [PLAYER’S ROLE](#player's-role)
