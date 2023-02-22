@@ -1,37 +1,6 @@
 # Game Title: Sudoku Game
 
-# Game Overview
 
-## High Concept
-[Insert high concept here]
-
-## Game Features
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
-- ...
-
-## Unique Selling Points
-- [Unique selling point 1]
-- [Unique selling point 2]
-- [Unique selling point 3]
-- ...
-
-## Game Objectives
-[Insert game objectives here]
-
-## Sub-Objectives
-- [Sub-objective 1]
-- [Sub-objective 2]
-- [Sub-objective 3]
-- ...
-
-## Premise
-### Game Setting
-[Insert game setting here]
-
-### Player's Role
-[Insert player's role here]
 
 ## Cover Page
 - Author: Peng Geng
