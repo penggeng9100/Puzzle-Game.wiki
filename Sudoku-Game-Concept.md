@@ -13,6 +13,7 @@
 5. [GAME SYNOPISIS](#game-synopsis)
     1. [GAME SETTING](#story-setting)
     2. [PLAYER’S ROLE](#PLAYER’S-ROLE)
+1. [Platform requirements](#Platform-requirements)
 
 ##  Cover Page
 - Author: Peng Geng
@@ -48,5 +49,7 @@ There is no specific story setting in Sudoku Challenge, as the game is focused e
 ###  Player's Role
 In Sudoku Challenge, the player takes on the role of a puzzle solver, working their way through a series of increasingly challenging Sudoku boards
 
+## Platform requirements
+### - Multiple difficulty levels to suit different skill levels
 
 
