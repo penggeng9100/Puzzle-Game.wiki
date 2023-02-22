@@ -10,9 +10,9 @@
 3. [GAME FEATURES](#game-features)
     1. [UNIQUE SELLING POINTS](#unique-selling-points)
 4. [GAME OBJECTIVES](#game-objectives)
-5. [Game Synopsis (Premise)](#game-synopsis-premise)
-    1. [GAME SETTING](#game-setting)
-    2. [PLAYER’S ROLE](#player's-role)
+5. [GAME SYNOPISIS](#game-synopsis)
+    1. [GAME SETTING](#story-setting)
+    2. [PLAYER’S ROLE](#PLAYER’S-ROLE)
 
 ##  Cover Page
 - Author: Peng Geng
@@ -37,9 +37,6 @@
 - Clean, minimalist design that focuses on the gameplay
 - Hint system to assist players when they get stuck
 
-##  Platform Requirements
-- PC: Windows 7 or higher
-- Mobile: iOS 9 or later, Android 4.1 and up
 
 ## Game Objectives
 The objective of Sudoku Challenge is to complete each puzzle by filling the grid with the correct numbers. The game provides players with a 9x9 grid, which is divided into nine 3x3 sections. Each row, column, and 3x3 section must contain all of the digits between 1 and 9 without any duplicates. Players can use hints and notes to help them solve the puzzle, and they can choose from multiple difficulty levels to suit their skill level.
