@@ -5,7 +5,7 @@
     1. Date
     1. Version
 2. [GAME OVERVIEW](#game-overview)
-    1. [HIGH CONCEPT](high-concept)
+    1. [HIGH CONCEPT](#high-concept)
 3. [GAME FEATURES](#game-features)
     1. [UNIQUE SELLING POINTS](#unique-selling-points)
 4. [GAME OBJECTIVES](#game-objectives)
