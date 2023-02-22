@@ -1,32 +1,53 @@
-# CONTENTS
+# Game Title: Sudoku Game
 
-## Primary Objective
+## Cover Page
+- Author: Peng Geng
+- Date: 2023.2.23
+- Version Number: 1
 
-- The primary objective of Sudoku Challenge is to fill a 9x9 grid with numbers so that each column, row, and 3x3 section contains all of the digits between 1 and 9.
+## Table of Contents
+1. Game Overview
+2. Game Features
+3. Platform Requirements
+4. Game Objectives
+5. Game Synopsis
+6. Game Team
 
-## Secondary Objective
+## Game Overview
+- Title: [Insert Game Title]
+- Platform: [Insert Platform]
+- Genre: [Insert Genre]
+- Rating: [Insert Rating]
+- Target Market: [Insert Target Market]
+- High Concept: [Insert High Concept]
 
-- In addition to the primary objective, players can earn bonus points by completing the puzzle within a certain time limit or by using fewer hints.
-# Table of Contents
+## Game Features
+- Unique Selling Point: [Insert Unique Selling Point]
+- Other Key Features:
+  - [Feature 1]
+  - [Feature 2]
+  - [Feature 3]
+  - ...
 
-- [Game Overview](#game-overview)
-- [Game Objectives](#game-objectives)
-- [Game Synopsis (Premise)](#game-synopsis-premise)
+## Platform Requirements
+- [Insert Platform Requirements]
 
-# Game Overview
+## Game Objectives
+[Insert Game Objectives]
 
-Sudoku Challenge is a puzzle game that challenges players to fill a 9x9 grid with numbers so that each column, row, and 3x3 section contains all of the digits between 1 and 9.
+## Game Synopsis
+### Story Setting
+[Insert Story Setting]
 
-# Game Objectives
+### Player's Role
+[Insert Player's Role]
 
-The objective of Sudoku Challenge is to complete each puzzle by filling the grid with the correct numbers.
+## Game Team
+[Insert Game Team information]
+- Member 1: [Insert Member 1 Name] (Role: [Insert Member 1 Role])
+- Member 2: [Insert Member 2 Name] (Role: [Insert Member 2 Role])
+- Member 3: [Insert Member 3 Name] (Role: [Insert Member 3 Role])
 
-# Game Synopsis (Premise)
+## Visuals
+[Insert visuals to illustrate the look and feel of your game]
 
-## Story Setting
-
-There is no specific story setting in Sudoku Challenge, as the game is focused entirely on the puzzle-solving mechanics. 
-
-## Player's Role
-
-In Sudoku Challenge, the player takes on the role of a puzzle solver, working their way through a series of increasingly challenging Sudoku boards.
